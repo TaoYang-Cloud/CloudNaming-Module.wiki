@@ -1,11 +1,4 @@
----
-external help file: CloudNaming-help.xml
-Module Name: CloudNaming
-online version:
-schema: 2.0.0
----
-
-# GetCloudNamingSupportedTypes
+# GetCloudNamingSupportedTypes Command
 
 ## SYNOPSIS
 Get supported Azure resource types from the CloudNaming module

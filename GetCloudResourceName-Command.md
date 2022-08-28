@@ -1,11 +1,4 @@
----
-external help file: CloudNaming-help.xml
-Module Name: CloudNaming
-online version:
-schema: 2.0.0
----
-
-# GetCloudResourceName
+# GetCloudResourceName Command
 
 ## SYNOPSIS
 Generate cloud resource names based on pre-defined naming standard.
