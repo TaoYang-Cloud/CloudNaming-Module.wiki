@@ -4,7 +4,7 @@ This folder contains the CloudNaming PowerShell module.
 
 | Version | Date | Author | Note |
 | :-----: | :--: | :----- | :--- |
-| 0.1.0 | 01/08/2022 | Tao Yang | Initial release |
+| 1.0.0 | 30/08/2022 | Tao Yang | Initial release |
 
 
 ## Running locally
@@ -17,10 +17,10 @@ Import-Module <path to CloudNaming.psm1>
 
 ## Documentation
 
-The CloudNaming module contains 2 functions that can be used in generating Cloud resource names for Contoso. The documentation for these 2 functions are located in the [docs](./docs) folder:
+The CloudNaming module contains 2 functions that can be used in generating Cloud resource names for Contoso. The documentation for these 2 functions are lsited below:
 
-* [GetCloudNamingSuportedTypes](./docs/GetCloudNamingSupportedTypes.md)
-* [GetCloudResourceName.md](./docs/GetCloudResourceName.md)
+* [GetCloudNamingSuportedTypes](GetCloudNamingSupportedTypes.md)
+* [GetCloudResourceName](GetCloudResourceName.md)
 
 A PowerShell help file is also generated from above listed markdown files. it can be accessed within PowerShell:
 
@@ -34,5 +34,5 @@ Get-Help GetCloudResourceName -full
 
 ## Instructions
 
-* [**How To Use CloudNaming Module**](./how-to-use.md)
-* [**How To Update CloudNaming Json Configuration File**](./Update-Json-Config-File.md)
+* [**How To Use CloudNaming Module**](how-to-use.md)
+* [**How To Update CloudNaming Json Configuration File**](Update-Json-Config-File.md)
