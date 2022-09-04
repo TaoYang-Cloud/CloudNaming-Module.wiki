@@ -34,6 +34,7 @@ Get-Help GetCloudResourceName -full
 
 #Help for NewCloudNamingConfigFile
 Get-Help NewCloudNamingConfigFile -full
+
 ```
 
 ## Instructions
