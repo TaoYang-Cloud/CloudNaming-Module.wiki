@@ -1,11 +1,12 @@
-# GetCloudNamingSupportedTypes Command
+
+# GetCloudNamingSupportedTypes
 
 ## SYNOPSIS
 Get supported Azure resource types from the CloudNaming module
 
 ## SYNTAX
 
-```
+```PowerShell
 GetCloudNamingSupportedTypes [[-configFilePath] <String>] [[-searchString] <String>] [[-cloud] <String>]
  [<CommonParameters>]
 ```
@@ -84,7 +85,7 @@ Accept wildcard characters: False
 
 ### -searchString
 OPTIONAL: Resource type search string.
-RegEx is supported.
+Regular Expression is supported.
 i.e.
 '^virtual machine$'
 

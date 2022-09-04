@@ -17,19 +17,23 @@ Import-Module <path to CloudNaming.psm1>
 
 ## Documentation
 
-The CloudNaming module contains 2 functions that can be used in generating Cloud resource names for Contoso. The documentation for these 2 functions are lsited below:
+The CloudNaming module contains 2 functions that can be used in generating Cloud resource names for your organization. The documentation for these 2 functions are listed below:
 
 * [GetCloudNamingSuportedTypes](GetCloudNamingSupportedTypes-Command)
 * [GetCloudResourceName](GetCloudResourceName-Command)
-
+* [NewCloudNamingConfigFile](NewCloudNamingConfigFile-Command)
+*
 A PowerShell help file is also generated from above listed markdown files. it can be accessed within PowerShell:
 
 ```PowerShell
 #Help for GetCloudNamingSuportedTypes
-Get-Help GetCloudNamingSuportedTypes -full
+Get-Help GetCloudNamingSupportedTypes -full
 
 #Help for GetCloudResourceName
 Get-Help GetCloudResourceName -full
+
+#Help for NewCloudNamingConfigFile
+Get-Help NewCloudNamingConfigFile -full
 ```
 
 ## Instructions
