@@ -4,7 +4,7 @@ This folder contains the CloudNaming PowerShell module.
 
 | Version | Date | Author | Note |
 | :-----: | :--: | :----- | :--- |
-| 1.0.0 | 30/08/2022 | Tao Yang | Initial release |
+| 1.0.0 | 04/09/2022 | Tao Yang | Initial release |
 
 
 ## Running locally
