@@ -98,7 +98,7 @@ After the `CloudNaming.json` configuration file is updated, make sure the follow
 
 #### Schema validation
 
-Validate the updated json file against it's Json Schema [`CloudNaming.schema.json`](./schema/CloudNaming.schema.json)
+Validate the updated json file against it's Json Schema [`CloudNaming.schema.json`](https://github.com/tyconsulting/CloudNaming-Module/blob/master/CloudNaming/CloudNaming.schema.json)
 
 In **PowerShell Core** (PowerShell v7.x), **NOT** Windows PowerShell (v5.x):
 
@@ -107,10 +107,11 @@ $json = get-content -path <path to CloudNaming.json> -raw
 $schema = get-content -path .<path to CloudNaming.schema.json> -raw
 test-json -json $Json -schema $schema
 ```
+>**NOTE:** when using the `CloudNaming` module, the configuration file is automatically validated against the schema.
 
 #### Increase Module Version Number
 
-Increase the `CloudNaming` PowerShell module version in [`CloudNaming.psd1`](./CloudNaming/CloudNaming.psd1) by updating the `ModuleVersion` attribute. the version must be updated otherwise the pipeline will not be able to publish the NuGet package to the Azure Artifacts NuGet feed due to version conflict.
+When updating the customized version of the `CloudNaming` module, make sure you increase the PowerShell module version in [`CloudNaming.psd1`]([./CloudNaming/CloudNaming.psd1](https://github.com/tyconsulting/CloudNaming-Module/blob/master/CloudNaming/CloudNaming.psd1)) by updating the `ModuleVersion` attribute. the version must be updated otherwise the pipeline will not be able to publish the updated version to the target PowerShell repository.
 
 >**IMPORTANT**: Generally, the [Semantic Versioning format](https://semver.org/) `MAJOR.MINOR.PATCH` are widely used for PowerShell modules. Make sure the guideline is followed when updating the version number:
 >
