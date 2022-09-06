@@ -22,7 +22,7 @@ The CloudNaming module contains 2 functions that can be used in generating Cloud
 * [GetCloudNamingSuportedTypes](GetCloudNamingSupportedTypes-Command)
 * [GetCloudResourceName](GetCloudResourceName-Command)
 * [NewCloudNamingConfigFile](NewCloudNamingConfigFile-Command)
-*
+
 A PowerShell help file is also generated from above listed markdown files. it can be accessed within PowerShell:
 
 ```PowerShell

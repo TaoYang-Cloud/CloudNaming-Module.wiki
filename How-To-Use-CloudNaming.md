@@ -123,3 +123,7 @@ kv   Key Vault       {kv-abc-p01-aue-bizapp-01}
 sa   Storage Account {saabcp01auebizapp01}
 vm   Virtual Machine {vm-abc-p01-app-bizapp-01}
 ```
+
+### Sample Azure DevOps YAML pipelines
+
+Several example pipelines are provided in the in the **CloudNaming-Module** repository under [pipeline-examples/pipelines](https://github.com/tyconsulting/CloudNaming-Module/tree/master/pipeline-examples/pipelines) folder.
