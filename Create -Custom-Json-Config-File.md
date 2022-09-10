@@ -1,4 +1,4 @@
-# Updating CloudNaming Json Configuration File
+# Creating and Updating Customized CloudNaming Json Configuration File
 
 ## Introduction
 
@@ -8,6 +8,8 @@ The **CloudNaming** PowerShell module comes with a configuration file [`CloudNam
 * Allowed values for certain input parameters
 
 The `CloudNaming` PowerShell module is designed in a way that all business rules are stored in the `CloudNaming.json` configuration file so it can be updated and maintained by people who are not PowerShell savvy.
+
+You can create a customized copy of the `CloudNaming.json` configuration file and use it with the `CloudNaming` PowerShell module. You can store your customized `CloudNaming.json` configuration file in a location of your choice. You can also update the `CloudNaming.json` configuration file to add new business rules or to change existing business rules.
 
 ## Instructions
 
@@ -19,6 +21,9 @@ The `CloudNaming.json` file is constructed as below:
     //defines how a valid value should be for each input parameter when executing the commands within CloudNaming module.
     },
     "allowedValues": {
+        "cloud": [
+        //defines all the allowed values for the "cloud" parameter.
+        ],
         "company": [
         //defines all the allowed values for the "company" parameter.
         ],
