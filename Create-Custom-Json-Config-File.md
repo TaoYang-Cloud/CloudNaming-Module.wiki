@@ -13,6 +13,13 @@ You can create a customized copy of the `CloudNaming.json` configuration file an
 
 ## Instructions
 
+Once the modle is installed, you can use the `NewCloudNamingConfigFile` command to create a customized copy of the `CloudNaming.json` configuration file. For example:
+
+```powershell
+# create a copy to C:\Temp\CustomCloudNamingConfig.json
+ NewCloudNamingConfigFile -configFilePath C:\Temp\CustomCloudNamingConfig.json
+```
+
 The `CloudNaming.json` file is constructed as below:
 
 ```json
