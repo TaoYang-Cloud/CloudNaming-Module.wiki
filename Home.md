@@ -17,7 +17,7 @@ Import-Module <path to CloudNaming.psm1>
 
 ## Documentation
 
-The CloudNaming module contains 2 functions that can be used in generating Cloud resource names for your organization. The documentation for these 2 functions are listed below:
+The CloudNaming module contains three functions that can be used in generating Cloud resource names for your organization. The documentation for these three functions are listed below:
 
 * [GetCloudNamingSuportedTypes](GetCloudNamingSupportedTypes-Command)
 * [GetCloudResourceName](GetCloudResourceName-Command)
